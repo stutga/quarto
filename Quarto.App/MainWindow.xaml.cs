@@ -1,0 +1,15 @@
+﻿using System.Windows;
+
+
+namespace Quarto.App
+{
+
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+            DataContext = new RootViewModel();
+        }
+    }
+}
